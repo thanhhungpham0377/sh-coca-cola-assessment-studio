@@ -305,6 +305,17 @@ html[data-theme="dark"] .tab-rb.on { color: #0B1120; }
 @container topbar (max-width: 960px) {
   .tab .tn { display: none; }
 }
+@container topbar (max-width: 900px) {
+  .tools {
+    flex: 0 1 auto;
+    min-width: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding-bottom: 2px;
+  }
+  .tools::-webkit-scrollbar { display: none; }
+  .tools .btn { flex-shrink: 0; }
+}
 
 /* Focus Mode */
 body.focus-mode .hero-strip { display: none; }
@@ -3200,6 +3211,18 @@ body[data-density="comfortable"] { line-height: 1.6; }
 @media (max-width: 760px), (max-aspect-ratio: 4/5) {
   .topbar .tabs { overflow-x: auto; scrollbar-width: none; min-width: 0; }
   .topbar .tabs::-webkit-scrollbar { display: none; }
+  .topbar .tools { overflow-x: auto; scrollbar-width: none; min-width: 0; flex: 0 1 auto; }
+  .topbar .tools::-webkit-scrollbar { display: none; }
+  .topbar .tools .btn { flex-shrink: 0; }
+  .btn { height: 34px; }
+  .btn.sm { height: 32px; }
+  .tab { height: 36px; }
+  .tab-grp { height: 36px; }
+  .tab-grp .tab { height: 34px; }
+  .tab-rb { width: 22px; height: 24px; font-size: 10.5px; }
+  .topbar { height: 58px; }
+  .subnav-bar { top: 58px; }
+  .subnav-pill { height: 32px; }
   #calc-float, #opq-tracker-float { max-width: calc(100vw - 16px); }
 }
 
