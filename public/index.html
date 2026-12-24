@@ -2729,128 +2729,6 @@ html[data-theme="dark"] body.sheet-mode .xl-sheet-tbl td.xl-cell-active {
 }
 
 /* =========================================================
- * LIQUID GLASS THEME (LIGHT & DARK, 100% OFFLINE CSS)
- * ========================================================= */
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) {
-  background-color: #E8F0FC;
-  background-image:
-    radial-gradient(at 10% 8%, rgba(59, 130, 246, .20) 0, transparent 48%),
-    radial-gradient(at 88% 12%, rgba(168, 85, 247, .16) 0, transparent 46%),
-    radial-gradient(at 78% 88%, rgba(236, 72, 153, .12) 0, transparent 50%),
-    radial-gradient(at 18% 84%, rgba(14, 165, 233, .15) 0, transparent 48%);
-}
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) {
-  background-color: #050914;
-  background-image:
-    radial-gradient(at 12% 10%, rgba(56, 189, 248, .18) 0, transparent 46%),
-    radial-gradient(at 88% 14%, rgba(139, 92, 246, .20) 0, transparent 48%),
-    radial-gradient(at 76% 86%, rgba(244, 63, 94, .14) 0, transparent 48%),
-    radial-gradient(at 16% 84%, rgba(20, 184, 166, .14) 0, transparent 46%);
-}
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .topbar,
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) #subnav-bar {
-  background: rgba(255, 255, 255, .80);
-  border-color: rgba(255, 255, 255, .72);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .90), 0 4px 20px rgba(15, 23, 42, .06);
-}
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .topbar,
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) #subnav-bar {
-  background: rgba(15, 23, 42, .58);
-  border-color: rgba(255, 255, 255, .14);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .16), 0 8px 28px rgba(0, 0, 0, .42);
-}
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .card,
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .kpi,
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .hero-strip,
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .ws-hero,
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .toc-rail,
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .method-card,
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .triplet-card,
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .pack-card,
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .exam-bar {
-  background: rgba(255, 255, 255, .78);
-  border: 1px solid rgba(255, 255, 255, .74);
-  border-radius: 14px;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .88), 0 10px 28px rgba(15, 23, 42, .07);
-}
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .card-alt,
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .sec-divider,
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .ws-legend-row,
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .ws-bar-item {
-  background: rgba(255, 255, 255, .44);
-  border-color: rgba(255, 255, 255, .62);
-  border-radius: 10px;
-}
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .card,
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .kpi,
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .hero-strip,
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .ws-hero,
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .toc-rail,
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .method-card,
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .triplet-card,
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .pack-card,
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .exam-bar {
-  background: rgba(15, 23, 42, .56);
-  border: 1px solid rgba(255, 255, 255, .14);
-  border-radius: 14px;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .18), 0 14px 36px rgba(0, 0, 0, .46);
-}
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .card-alt,
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .sec-divider,
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .ws-legend-row,
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .ws-bar-item {
-  background: rgba(30, 41, 59, .50);
-  border-color: rgba(255, 255, 255, .12);
-  border-radius: 10px;
-}
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .review-modal-box,
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .calc-float,
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .opq-float,
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .modal-box,
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .vocab-flashcard {
-  background: rgba(255, 255, 255, .90);
-  border: 1px solid rgba(255, 255, 255, .82);
-  border-radius: 16px;
-}
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .review-modal-box,
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .calc-float,
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .opq-float,
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .modal-box,
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .vocab-flashcard {
-  background: rgba(15, 23, 42, .84);
-  border: 1px solid rgba(255, 255, 255, .18);
-  border-radius: 16px;
-}
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .vocab-review-box,
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .vocab-review-card,
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .opq-note-row {
-  background: rgba(255, 255, 255, .64);
-  border-color: rgba(255, 255, 255, .68);
-}
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .vocab-review-box,
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .vocab-review-card,
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .opq-note-row {
-  background: rgba(15, 23, 42, .62);
-  border-color: rgba(255, 255, 255, .14);
-}
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .vocab-review-box,
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .vocab-review-card {
-  background: rgba(15, 23, 42, .62);
-  border-color: rgba(255, 255, 255, .14);
-}
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .review-modal-backdrop.is-full .review-modal-box,
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .review-modal-backdrop.is-full .review-modal-box {
-  border-radius: 0;
-  border-left: 0;
-  border-right: 0;
-}
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .subnav-pill,
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .pill,
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .badge {
-  border-radius: 999px;
-}
-
-/* =========================================================
  * IMMERSIVE ACTIVE EXAM COCKPIT (v5.1)
  * ========================================================= */
 body.exam-running:not(.sheet-decoy) .toc-rail,
@@ -2967,24 +2845,6 @@ body.hide-topbar .exam-stage-body .split-pane > div:last-child {
 body.sheet-mode:not(.sheet-decoy) .exam-footer-bar { bottom: 66px; }
 @container workspace (max-width: 920px) {
   .exam-footer-bar .kbd-hint { display: none; }
-}
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .exam-hud,
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .exam-footer-bar {
-  background: rgba(255, 255, 255, .84);
-  border: 1px solid rgba(255, 255, 255, .78);
-  border-radius: 14px;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .88), 0 10px 28px rgba(15, 23, 42, .08);
-}
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .exam-hud,
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .exam-footer-bar {
-  background: rgba(15, 23, 42, .72);
-  border: 1px solid rgba(255, 255, 255, .16);
-  border-radius: 14px;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .18), 0 14px 36px rgba(0, 0, 0, .50);
-}
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .exam-hud-qstrip {
-  background: rgba(30, 41, 59, .45);
-  border-top-color: rgba(255, 255, 255, .10);
 }
 
 /* Global themed textarea & V2 Video Mock Executive Split Stage */
@@ -3157,18 +3017,6 @@ html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.
 @container workspace (max-width: 560px) {
   .vm-prep-grid { grid-template-columns: 1fr; }
 }
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .ta,
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .vm-prep-item,
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .vm-deck-strip {
-  background: rgba(15, 23, 42, .56);
-  border-color: rgba(255, 255, 255, .14);
-}
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .ta,
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .vm-prep-item,
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .vm-deck-strip {
-  background: rgba(255, 255, 255, .64);
-  border-color: rgba(15, 23, 42, .12);
-}
 
 /* Adaptive Multi-Screen / Aspect-Ratio Scaling System */
 body[data-width-mode="narrow"] { --shell-max: 1320px; --wrap-max: 1020px; }
@@ -3302,14 +3150,6 @@ body.toc-resizing { cursor: ew-resize !important; user-select: none; }
   background: var(--sf-alt);
   border: 1px solid var(--border);
 }
-body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .display-popover {
-  background: rgba(255, 255, 255, .92);
-  border-color: rgba(255, 255, 255, .78);
-}
-html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.sheet-mode) .display-popover {
-  background: rgba(15, 23, 42, .84);
-  border-color: rgba(255, 255, 255, .18);
-}
 
 </style>
 </head>
@@ -3359,7 +3199,6 @@ html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.
     <button type="button" class="btn" id="btn-work-toggle" title="Chế độ Văn phòng / Ẩn AFL (Alt+W)">Work</button>
     <button type="button" class="btn" id="btn-boss-toggle" title="Màn hình Excel khẩn cấp (Alt+B hoặc đúp Esc)">Sheet</button>
     <button type="button" class="btn" id="btn-display-toggle" title="Tùy chỉnh co giãn màn hình, tỷ lệ &amp; mật độ (Alt+Z)" style="padding:0 6px">Aa</button>
-    <button type="button" class="btn" id="btn-style-toggle" title="Chuyển giao diện Chuẩn / Liquid Glass">Glass</button>
     <button type="button" class="btn" id="btn-theme-toggle">Tối</button>
     <button type="button" class="btn" id="btn-logout" title="Đăng xuất khỏi phiên làm việc" style="display:none">Thoát</button>
     <button type="button" class="btn" id="btn-topbar-hide" title="Ẩn thanh tiêu đề (Alt+H)" aria-label="Ẩn thanh tiêu đề" style="padding:0 7px">&#9650;</button>
@@ -11205,7 +11044,6 @@ window.SHL_V38_STEALTH = (function () {
   function defaultStore() {
     return {
       theme: "light",
-      uiStyle: "classic",
       viGloss: true,
       focusMode: false,
       activeTab: "overview",
@@ -11676,8 +11514,6 @@ window.SHL_V38_STEALTH = (function () {
     var isDecoy = !!decoyId;
 
     document.documentElement.setAttribute("data-theme", store.theme === "dark" ? "dark" : "light");
-    var uiStyle = store.uiStyle === "liquid-glass" ? "liquid-glass" : "classic";
-    document.body.setAttribute("data-ui-style", uiStyle);
     document.body.classList.toggle("show-gloss", !!store.viGloss);
     document.body.classList.toggle("focus-mode", !!store.focusMode);
     document.body.classList.toggle("work-mode", isWork);
@@ -11690,7 +11526,6 @@ window.SHL_V38_STEALTH = (function () {
     document.body.classList.toggle("exam-running", store.activeTab === "mock" && !!(runtime.mock && runtime.mock.phase === "running"));
 
     var bTheme = document.getElementById("btn-theme-toggle");
-    var bStyle = document.getElementById("btn-style-toggle");
     var bGloss = document.getElementById("btn-gloss-toggle");
     var bFocus = document.getElementById("btn-focus-toggle");
     var bCalc = document.getElementById("btn-calc-toggle");
@@ -11698,10 +11533,6 @@ window.SHL_V38_STEALTH = (function () {
     var bWork = document.getElementById("btn-work-toggle");
     var bBoss = document.getElementById("btn-boss-toggle");
     if (bTheme) bTheme.textContent = store.theme === "dark" ? "Sáng" : "Tối";
-    if (bStyle) {
-      bStyle.classList.toggle("active-toggle", uiStyle === "liquid-glass");
-      bStyle.textContent = uiStyle === "liquid-glass" ? "Glass: ON" : "Glass";
-    }
     if (bGloss) bGloss.classList.toggle("active-toggle", !!store.viGloss);
     if (bFocus) bFocus.classList.toggle("active-toggle", !!store.focusMode);
     if (bCalc) bCalc.classList.toggle("active-toggle", !!runtime.calc.open);
@@ -20560,12 +20391,6 @@ window.SHL_V38_STEALTH = (function () {
     });
     document.getElementById("brand-home").addEventListener("click", function () { navigateGroup("overview"); });
     document.getElementById("btn-theme-toggle").addEventListener("click", function () { store.theme = store.theme === "dark" ? "light" : "dark"; saveStore(); applyChromeClasses(); });
-    var bStyleToggle = document.getElementById("btn-style-toggle");
-    if (bStyleToggle) bStyleToggle.addEventListener("click", function () {
-      store.uiStyle = store.uiStyle === "liquid-glass" ? "classic" : "liquid-glass";
-      saveStore();
-      applyChromeClasses();
-    });
     document.getElementById("btn-gloss-toggle").addEventListener("click", function () { store.viGloss = !store.viGloss; saveStore(); applyChromeClasses(); });
     document.getElementById("btn-focus-toggle").addEventListener("click", function () { store.focusMode = !store.focusMode; saveStore(); applyChromeClasses(); });
     document.getElementById("btn-calc-toggle").addEventListener("click", toggleCalculator);
