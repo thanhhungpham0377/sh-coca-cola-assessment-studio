@@ -3373,6 +3373,7 @@ html[data-theme="dark"] body[data-ui-style="liquid-glass"]:not(.work-mode):not(.
     <button type="button" class="btn" id="btn-display-toggle" title="Tùy chỉnh co giãn màn hình, tỷ lệ &amp; mật độ (Alt+Z)" style="padding:0 6px">Aa</button>
     <button type="button" class="btn" id="btn-style-toggle" title="Chuyển giao diện Chuẩn / Liquid Glass">Glass</button>
     <button type="button" class="btn" id="btn-theme-toggle">Tối</button>
+    <button type="button" class="btn" id="btn-logout" title="Đăng xuất khỏi phiên làm việc" style="display:none">Thoát</button>
     <button type="button" class="btn" id="btn-topbar-hide" title="Ẩn thanh tiêu đề (Alt+H)" aria-label="Ẩn thanh tiêu đề" style="padding:0 7px">&#9650;</button>
   </div>
 </header>
@@ -21264,6 +21265,16 @@ window.SHL_V38_STEALTH = (function () {
   else init();
 })();
 
+</script>
+<script>
+(function () {
+  if (!/^https?:$/.test(location.protocol)) return;
+  var btn = document.getElementById("btn-logout");
+  if (btn) {
+    btn.style.display = "";
+    btn.addEventListener("click", function () { location.href = "/logout"; });
+  }
+})();
 </script>
 </body>
 </html>

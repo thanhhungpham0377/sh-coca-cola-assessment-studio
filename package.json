@@ -1,0 +1,14 @@
+{
+  "name": "sh-coca-cola-assessment-studio",
+  "version": "5.0.1",
+  "private": true,
+  "description": "SHL & Coca-Cola Assessment Studio — authenticated single-file app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "hash": "node server.js --hash"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

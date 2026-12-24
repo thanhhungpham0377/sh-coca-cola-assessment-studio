@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: sh-coca-cola-assessment-studio
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: node server.js
+    healthCheckPath: /api/me
+    envVars:
+      - key: AUTH_USERS
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
